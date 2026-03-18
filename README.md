@@ -5,7 +5,7 @@
 ![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-> **DA/BA Portfolio Project 2** — Exploratory Data Analysis on Netflix's content catalog to uncover strategy patterns, audience targeting, and market trends.
+> Exploratory Data Analysis on Netflix's content catalog to uncover strategy patterns, audience targeting, and market trends.
 
 ---
 
