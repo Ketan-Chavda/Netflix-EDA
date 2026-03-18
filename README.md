@@ -173,15 +173,12 @@ jupyter notebook Netflix_EDA_Ketan_Chavda.ipynb
 
 ---
 
-## 📁 Portfolio Roadmap
+## 📁 Portfolio 
 
 | # | Project | Status |
 |---|---------|--------|
 | 01 | RSVP Movies — SQL Case Study | ✅ Completed |
 | 02 | Netflix — EDA with Python | ✅ Completed |
-| 03 | Lead Scoring — Logistic Regression | 🔄 Up Next |
-| 04 | Credit Risk — Classification | ⏳ Upcoming |
-| 05 | E-commerce — Capstone Project | ⏳ Upcoming |
 
 ---
 
@@ -191,5 +188,3 @@ jupyter notebook Netflix_EDA_Ketan_Chavda.ipynb
 📎 GitHub: [github.com/Ketan-Chavda](https://github.com/Ketan-Chavda)
 
 ---
-
-*Project 2 of 5 — DA/BA Portfolio*
