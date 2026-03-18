@@ -4,7 +4,6 @@
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Portfolio](https://img.shields.io/badge/Portfolio-Project%202%20of%205-E50914)
 
 > **DA/BA Portfolio Project 2** — Exploratory Data Analysis on Netflix's content catalog to uncover strategy patterns, audience targeting, and market trends.
 
